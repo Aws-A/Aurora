@@ -46,7 +46,7 @@ h5{
     font-size: 25px;
     margin-top: 0px;
     margin-bottom: 5%;
-    color: #C0C0C0;
+    color: #797979;
 }
 
 p {
@@ -69,8 +69,8 @@ p {
 }
 
 header {
-             display: flex;
-             justify-content: space-between;
+    display: flex;
+    justify-content: space-between;
 }
 
 nav {
@@ -103,39 +103,51 @@ a{
 .content {
     width: 90%;
     margin-left: 10%;
+    position: relative;
 }
 
 .content img {
-    width: 25%;
+    width: 20%;
     position: absolute;
 }
 
-.pImg {
-    margin-top: 15%;
-    margin-left: 1%;
-}
-
-.dImg {
-    margin-top: -3%;
-    margin-left: 20%;
-}
-.gImg {
-    margin-top: 15%;
-    margin-left: 40%;
-}
-
-.vImg {
-    margin-top: 50%;
+.grImg {
+    margin-top: 10%;
     margin-left: 10%;
 }
 
-.grImg {
-    margin-top: 40%;
-    margin-left: 40%;
+.gImg {
+    margin-top: 0%;
+    margin-left: 30%;
+}
+
+.vImg {
+    margin-top: 10%;
+    margin-left: 50%;
+}
+
+.plImg {
+    margin-top: 35%;
+    margin-left: 45%;
+}
+
+.dImg {
+    margin-top: 35%;
+    margin-left: 20%;
+}
+
+.poly {
+    position: absolute;
+    top: 150;
+    left: 320;
+    width: 45%;
+    height: auto;
+    z-index: 2;
+    pointer-events: none;
 }
 
 footer {
-    margin-top: 90%;
+    margin-top: 60%;
     background-image: footer;
 }
 
@@ -193,6 +205,7 @@ footer p {
 
 .pImg {
     width: 22%;
+    margin-left: 1%;
 }
 
 .Em {
@@ -201,8 +214,8 @@ footer p {
 }
 
 .num {
-    margin-left: 10%;
-    margin-top: 19%;
+    margin-left: 12%;
+    margin-top: 5%;
 }
 
 .socials {
