@@ -109,8 +109,80 @@ hr {
     margin: 7% 25%;
 }
 
+.into {
+    background-image: url("../images/heroBg.png");
+    background-size: 105% 105%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 15px;
+    padding: 50px;
+    width: 50%;
+    margin: -5% 15%;
+    box-sizing: border-box;
+}
+
+.into p {
+    width: 80%;
+    margin-left: 2%;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0) 15%,
+        rgba(46, 166, 207, 0.9) 100%
+    );
+    pointer-events: none;
+}
+
+/* Bubble sizes and positions */
+.bubble1 {
+    width: 50px;
+    height: 50px;
+    top: 30%;
+    left: 15%;
+    animation: float1 5s ease-in-out infinite;
+}
+
+.bubble2 {
+    width: 30px;
+    height: 30px;
+    top: 35%;
+    right: 35%;
+    animation: float2 6s ease-in-out infinite;
+}
+
+.bubble3 {
+    width: 50px;
+    height: 50px;
+    bottom: 27%;
+    left: 30%;
+    animation: float3 7s ease-in-out infinite;
+}
+
+
+@keyframes float1 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(10px, -12px); }
+}
+
+@keyframes float2 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(-8px, 10px); }
+}
+
+@keyframes float3 {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(12px, -8px); }
+}
+
 .content {
     width: 75%;
+    margin-top: 25%;
+    margin-bottom: 75%;
     margin-left: 17%;
     position: relative;
 }
@@ -121,34 +193,34 @@ hr {
 }
 
 .grImg {
-    margin-top: 7%;
-    margin-left: 8%;
+    margin-top: 2%;
+    margin-left: 3%;
 }
 
 .gImg {
-    margin-top: -17%;
+    margin-top: -22%;
     margin-left: 30%;
 }
 
 .vImg {
-    margin-top: 0%;
+    margin-top: -5%;
     margin-left: 55%;
     width: 40%;
 }
 
 .plImg {
-    margin-top: 30%;
+    margin-top: 25%;
     margin-left: 40%;
 }
 
 .dImg {
-    margin-top: 30%;
-    margin-left: 20%;
+    margin-top: 25%;
+    margin-left: 15%;
 }
 
 .poly {
     position: absolute;
-    top: 150;
+    top: 570;
     left:380;
     width: 40%;
     height: auto;
